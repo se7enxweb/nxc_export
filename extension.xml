@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="nxc_export">
+    <metadata>
+        <name>nxc_export</name>
+        <version>1.0</version>
+        <status>community</status>
+        <copyright>Copyright (C) nxc; Copyright (C) 2026 7x</copyright>
+        <license>as stated by the original authors</license>
+        <info_url>https://github.com/se7enxweb/nxc_export</info_url>
+    </metadata>
+</extension>

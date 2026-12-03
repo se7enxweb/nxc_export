@@ -10,6 +10,7 @@ class nxc_exportInfo {
 		return array(
 			'Name'      => 'NXC Export',
 			'Version'   => '1.0',
+			'Official status'   => 'Community Project',
 			'Author'    => 'SD / NXC International SA',
 			'Copyright' => 'Copyright &copy; 2010 <a href="http://nxc.no" target="blank">NXC Consulting</a>'
 		);
